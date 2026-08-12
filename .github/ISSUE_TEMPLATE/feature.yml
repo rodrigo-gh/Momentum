@@ -1,0 +1,23 @@
+name: Feature
+description: Propose a user-facing improvement
+title: '[Feature] '
+labels: ['type: feature']
+body:
+  - type: textarea
+    id: story
+    attributes:
+      label: User story
+      description: Who needs this, what do they need, and why?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: Use a checklist with observable outcomes.
+    validations:
+      required: true
+  - type: textarea
+    id: privacy
+    attributes:
+      label: Privacy, accessibility and offline considerations
